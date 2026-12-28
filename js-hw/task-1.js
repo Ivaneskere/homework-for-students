@@ -5,5 +5,12 @@
 */
 
 const person = {
-    
+    name: "Ivan",
+    age: 20,
+    address: {
+        city: "Lviv",
+        street: "Shevchenka"
+    }
 };
+
+console.log(person);
